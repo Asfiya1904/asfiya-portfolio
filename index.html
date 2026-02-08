@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asfiya Firdose — FinTech • Compliance • Analytics</title>
+  <meta name="description" content="Portfolio of Asfiya Firdose — FinTech MSc candidate (DBS), compliance & analytics experience (Accenture, EY), projects in fraud detection and BNPL market research." />
+  <meta name="theme-color" content="#0b0f1a" />
+
+  <!-- Open Graph (nice previews when you share the link) -->
+  <meta property="og:title" content="Asfiya Firdose — Portfolio" />
+  <meta property="og:description" content="FinTech • Compliance • Analytics | Accenture • EY | Projects: Fraud Detection, BNPL Research" />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #070A12;
+      --panel: rgba(255,255,255,.06);
+      --panel2: rgba(255,255,255,.09);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.66);
+      --line: rgba(255,255,255,.12);
+      --brand: #7C5CFF;
+      --brand2:#2EE59D;
+      --warn:#FFB020;
+      --shadow: 0 20px 70px rgba(0,0,0,.55);
+      --radius: 22px;
+      --radius2: 28px;
+      --max: 1120px;
+    }
+    [data-theme="light"]{
+      --bg:#F7F8FC;
+      --panel: rgba(0,0,0,.04);
+      --panel2: rgba(0,0,0,.07);
+      --text: rgba(0,0,0,.88);
+      --muted: rgba(0,0,0,.60);
+      --line: rgba(0,0,0,.12);
+      --shadow: 0 18px 60px rgba(10,15,30,.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 800px at 20% -10%, rgba(124,92,255,.35), transparent 55%),
+                  radial-gradient(900px 700px at 100% 10%, rgba(46,229,157,.25), transparent 60%),
+                  radial-gradient(800px 600px at 40% 110%, rgba(255,176,32,.10), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 80px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(12px);
+      background: linear-gradient(to bottom, rgba(0,0,0,.35), rgba(0,0,0,0));
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    [data-theme="light"] .topbar{
+      background: linear-gradient(to bottom, rgba(255,255,255,.75), rgba(255,255,255,0));
+      border-bottom: 1px solid rgba(0,0,0,.06);
+    }
+    .nav{
+      max-width:var(--max); margin:0 auto; padding:14px 18px;
+      display:flex; gap:14px; align-items:center; justify-content:space-between;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:800; letter-spacing:.2px;
+    }
+    .logo{
+      width:34px; height:34px; border-radius:12px;
+      background:
+        radial-gradient(10px 10px at 30% 30%, rgba(255,255,255,.9), rgba(255,255,255,0)),
+        conic-gradient(from 210deg, var(--brand), var(--brand2), var(--brand));
+      box-shadow: 0 10px 30px rgba(124,92,255,.20);
+      position:relative;
+      overflow:hidden;
+    }
+    .logo::after{
+      content:"";
+      position:absolute; inset:-40%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+      transform: rotate(25deg);
+      animation: sheen 4.2s infinite;
+    }
+    @keyframes sheen{
+      0%{transform:translateX(-60%) rotate(25deg)}
+      45%{transform:translateX(60%) rotate(25deg)}
+      100%{transform:translateX(60%) rotate(25deg)}
+    }
+    .navlinks{display:flex; gap:14px; align-items:center; flex-wrap:wrap; justify-content:flex-end}
+    .pill{
+      padding:10px 12px; border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
+      font-weight:650;
+      transition:.2s transform,.2s background,.2s color,.2s border-color;
+      cursor:pointer;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .pill:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); color:var(--text); border-color: rgba(255,255,255,.22)}
+    [data-theme="light"] .pill{background: rgba(0,0,0,.02)}
+    .pill.primary{
+      background: linear-gradient(90deg, rgba(124,92,255,.25), rgba(46,229,157,.18));
+      color: var(--text);
+      border-color: rgba(124,92,255,.35);
+    }
+    .pill.primary:hover{border-color: rgba(46,229,157,.42)}
+    .hero{
+      padding:44px 0 24px;
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr; padding-top:26px}
+    }
+    .card{
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    [data-theme="light"] .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.80), rgba(255,255,255,.55));
+    }
+    .card.pad{padding:22px}
+    .kicker{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+      color:var(--muted);
+      font-weight:650;
+      font-size:14px;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:99px;
+      background: var(--brand2);
+      box-shadow: 0 0 0 6px rgba(46,229,157,.13);
+    }
+    h1{
+      margin:14px 0 8px;
+      font-size: clamp(34px, 4.2vw, 52px);
+      line-height:1.02;
+      letter-spacing:-.8px;
+    }
+    .sub{
+      margin:0;
+      color:var(--muted);
+      font-size: 16px;
+      line-height: 1.55;
+      max-width: 62ch;
+    }
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+    .ghost{
+      background: rgba(255,255,255,.03);
+      border-color: rgba(255,255,255,.14);
+      color: var(--text);
+    }
+    .ghost:hover{background: rgba(255,255,255,.06)}
+    .split{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+    }
+    .mini{
+      padding:16px;
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.03);
+      transition: .18s transform, .18s background, .18s border-color;
+    }
+    .mini:hover{transform: translateY(-2px); background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.22)}
+    [data-theme="light"] .mini{background: rgba(0,0,0,.02)}
+    .mini h3{margin:0 0 6px; font-size:14px; color:var(--muted); font-weight:800; letter-spacing:.25px; text-transform:uppercase}
+    .mini p{margin:0; font-weight:750}
+    .grid{
+      margin-top:16px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 860px){ .grid{grid-template-columns:1fr} }
+    .section{
+      margin-top:18px;
+      padding-top:18px;
+    }
+    .sectionHead{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      margin-bottom:12px;
+    }
+    .sectionHead h2{
+      margin:0;
+      font-size: 18px;
+      letter-spacing:-.2px;
+    }
+    .muted{color:var(--muted)}
+    .chips{display:flex; gap:8px; flex-wrap:wrap}
+    .chip{
+      padding:8px 10px;
+      border-radius:999px;
+      background: rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      font-weight:700;
+      color:var(--muted);
+      cursor:pointer;
+      transition:.18s transform,.18s background,.18s color,.18s border-color;
+    }
+    .chip:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); color:var(--text); border-color: rgba(255,255,255,.22)}
+    .chip.active{
+      color: var(--text);
+      border-color: rgba(124,92,255,.42);
+      background: linear-gradient(90deg, rgba(124,92,255,.22), rgba(46,229,157,.12));
+    }
+    .list{display:grid; gap:12px}
+    .item{
+      padding:16px;
+      border-radius: var(--radius);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      position:relative;
+      overflow:hidden;
+    }
+    .item::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: radial-gradient(900px 240px at 10% 10%, rgba(124,92,255,.20), transparent 45%),
+                  radial-gradient(700px 220px at 70% 0%, rgba(46,229,157,.14), transparent 45%);
+      opacity:0;
+      transition:.22s opacity;
+    }
+    .item:hover::before{opacity:1}
+    .item > *{position:relative}
+    .row{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap}
+    .title{font-weight:900; letter-spacing:-.2px}
+    .meta{color:var(--muted); font-weight:700; font-size:13px}
+    .bullets{margin:10px 0 0; padding-left:18px; color:var(--muted); line-height:1.55}
+    .bullets li{margin:4px 0}
+    .tagRow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
+    .tag{
+      font-size:12px;
+      padding:6px 8px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      color: var(--muted);
+      background: rgba(255,255,255,.03);
+      font-weight:800;
+    }
+    .footer{
+      margin-top:22px;
+      padding:18px;
+      border:1px solid var(--line);
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.03);
+      display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center;
+    }
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size:12px;
+      padding:3px 7px;
+      border-radius:8px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+    }
+    .toast{
+      position:fixed;
+      left:50%;
+      bottom:20px;
+      transform: translateX(-50%) translateY(18px);
+      opacity:0;
+      padding:10px 12px;
+      border-radius: 999px;
+      border:1px solid var(--line);
+      background: rgba(10,12,18,.72);
+      backdrop-filter: blur(10px);
+      color: rgba(255,255,255,.92);
+      font-weight:750;
+      box-shadow: var(--shadow);
+      transition: .25s transform, .25s opacity;
+      z-index:100;
+      pointer-events:none;
+    }
+    [data-theme="light"] .toast{background: rgba(255,255,255,.85); color: rgba(0,0,0,.85)}
+    .toast.show{opacity:1; transform: translateX(-50%) translateY(0)}
+    .sr{position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;}
+  </style>
+</head>
+
+<body data-theme="dark">
+  <div class="topbar">
+    <div class="nav">
+      <div class="brand" role="banner" aria-label="Site header">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px; color:var(--muted); font-weight:800; letter-spacing:.2px">ASFIYA FIRDOSE</div>
+          <div style="font-size:12px; color:var(--muted); font-weight:700">FinTech • Compliance • Analytics</div>
+        </div>
+      </div>
+
+      <div class="navlinks" role="navigation" aria-label="Primary">
+        <a class="pill" href="#work">Experience</a>
+        <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#contact">Contact</a>
+        <button class="pill ghost" id="themeBtn" type="button" aria-label="Toggle theme">🌙 / ☀️</button>
+        <button class="pill primary" id="copyBtn" type="button">Copy Contact</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="card pad">
+        <div class="kicker">
+          <span class="dot" aria-hidden="true"></span>
+          <span>MSc Financial Technology (DBS) • Compliance & Analytics</span>
+          <span class="kbd" title="Try keyboard shortcuts">Press <b>/</b> to search</span>
+        </div>
+
+        <h1>Building safer financial systems—<br/>with data, controls, and clarity.</h1>
+
+        <p class="sub">
+          I’m <b>Asfiya Firdose</b>, a FinTech MSc candidate in Dublin with experience across
+          <b>case review & documentation</b>, <b>risk alert handling</b>, <b>reconciliations</b>, and <b>audit-ready reporting</b>
+          (Accenture • EY). I love turning messy operational signals into clean decisions.
+        </p>
+
+        <div class="ctaRow">
+          <a class="pill primary" href="#projects">See my work</a>
+          <a class="pill ghost" href="#work">View experience</a>
+          <a class="pill ghost" href="#contact">Hire / collaborate</a>
+        </div>
+
+        <div class="grid" style="margin-top:18px;">
+          <div class="mini" data-tilt>
+            <h3>Current Focus</h3>
+            <p>Financial Crime, AML, Risk & Regulation</p>
+          </div>
+          <div class="mini" data-tilt>
+            <h3>Signature Strength</h3>
+            <p>Audit-ready documentation + crisp written rationale</p>
+          </div>
+          <div class="mini" data-tilt>
+            <h3>Best Tools</h3>
+            <p>Excel, Python (data), Power BI, SQL (basic), JIRA</p>
+          </div>
+          <div class="mini" data-tilt>
+            <h3>Based In</h3>
+            <p>Dublin, Ireland • Stamp 1G</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column: interactive “Signal Board” -->
+      <aside class="card pad" aria-label="Interactive signal board">
+        <div class="sectionHead" style="margin-bottom:10px">
+          <h2 style="margin:0">Signal Board</h2>
+          <div class="muted" style="font-weight:750; font-size:13px">interactive • clickable</div>
+        </div>
+
+        <div class="list" id="signalList" style="margin-top:8px">
+          <!-- injected by JS -->
+        </div>
+
+        <div class="footer" style="margin-top:14px">
+          <div>
+            <div style="font-weight:900">Quick actions</div>
+            <div class="muted" style="font-weight:700; font-size:13px">Try: click a signal • filter projects</div>
+          </div>
+          <div class="chips">
+            <button class="chip active" data-filter="all" type="button">All</button>
+            <button class="chip" data-filter="compliance" type="button">Compliance</button>
+            <button class="chip" data-filter="data" type="button">Data</button>
+            <button class="chip" data-filter="product" type="button">Delivery</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="work">
+      <div class="sectionHead">
+        <h2>Experience</h2>
+        <div class="muted">Hover for highlight • built from your CV</div>
+      </div>
+
+      <div class="list">
+        <article class="item">
+          <div class="row">
+            <div>
+              <div class="title">Supervisor (Part-time) — Best Menswear, Dublin</div>
+              <div class="meta">Dec 2024 – Present</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Operations</span><span class="tag">KPI reporting</span><span class="tag">Reconciliations</span>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Oversee daily store operations including cash handling, refunds, and end-of-day reconciliations.</li>
+            <li>Prepare daily/weekly sales and KPI reports in Excel, tracking trends and variances.</li>
+            <li>Investigate discrepancies and exceptions, ensuring accurate records and timely resolution.</li>
+            <li>Act as escalation point during shifts, maintaining procedures and service standards.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="row">
+            <div>
+              <div class="title">Tax Analyst (Finance Operations & Reporting) — Ernst & Young (EY), India</div>
+              <div class="meta">Oct 2023 – May 2024</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Reconciliations</span><span class="tag">Variance analysis</span><span class="tag">Audit schedules</span>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Reviewed trial balances and general ledger extracts to support tax compliance and regulatory reporting.</li>
+            <li>Performed reconciliations and variance analysis to identify anomalies and data integrity issues.</li>
+            <li>Prepared structured workpapers and audit schedules aligned to internal controls.</li>
+            <li>Responded to audit queries with clear explanations and supporting evidence.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <div class="row">
+            <div>
+              <div class="title">Trust & Safety Associate (Team Lead) — Accenture, India</div>
+              <div class="meta">Jan 2022 – Sep 2023</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Case review</span><span class="tag">Risk alerts</span><span class="tag">SLA</span><span class="tag">Documentation</span>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Conducted high-volume case reviews involving user accounts, transactions, and related data.</li>
+            <li>Performed verification/validation checks aligned with internal policies and escalation thresholds.</li>
+            <li>Reviewed risk-related alerts and flagged activity using internal tools with consistent review logic.</li>
+            <li>Maintained detailed case notes and rationales for audit-ready documentation and SLA adherence.</li>
+            <li>Analysed repeat issues and control gaps with quality/policy teams to improve processes.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="sectionHead">
+        <h2>Projects</h2>
+        <div class="muted">Filter using the chips above • click cards to expand</div>
+      </div>
+
+      <div class="list" id="projectList">
+        <article class="item project" data-tags="data,compliance" tabindex="0" role="button" aria-label="Open project details">
+          <div class="row">
+            <div>
+              <div class="title">FinSec — AI-Powered Fraud Detection Platform (Academic)</div>
+              <div class="meta">Python • anomaly flagging • risk-scoring • GDPR-aware handling</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Data</span><span class="tag">Fraud</span><span class="tag">Risk scoring</span>
+            </div>
+          </div>
+          <div class="muted" style="margin-top:10px">
+            Built a prototype to analyze transactional data, flag anomalies, and output structured alert summaries.
+            <span class="kbd">Click / Enter</span>
+          </div>
+          <div class="details" hidden>
+            <ul class="bullets">
+              <li>Designed simple alert outputs with structured summaries for investigation workflows.</li>
+              <li>Implemented basic risk-scoring logic for prioritisation.</li>
+              <li>Kept secure handling in mind (GDPR-aware access control approach).</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="item project" data-tags="compliance,product" tabindex="0" role="button" aria-label="Open project details">
+          <div class="row">
+            <div>
+              <div class="title">BNPL Market Research — Ireland (2025)</div>
+              <div class="meta">Regulatory • compliance • consumer protection • AML implications</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Compliance</span><span class="tag">Research</span><span class="tag">BNPL</span>
+            </div>
+          </div>
+          <div class="muted" style="margin-top:10px">
+            Researched BNPL providers in Ireland, summarizing regulatory considerations and risk implications.
+            <span class="kbd">Click / Enter</span>
+          </div>
+          <div class="details" hidden>
+            <ul class="bullets">
+              <li>Mapped key compliance risks and market practices.</li>
+              <li>Summarized consumer protection themes and AML considerations in digital lending models.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="sectionHead">
+        <h2>Skills Snapshot</h2>
+        <div class="muted">Hover to see “why it matters”</div>
+      </div>
+
+      <div class="grid">
+        <div class="card pad">
+          <div class="title">Core Strengths</div>
+          <div class="muted" style="margin-top:6px">What you can rely on me for.</div>
+
+          <div class="list" style="margin-top:12px">
+            <div class="mini" data-tip="Clear case notes reduce audit friction and speed up investigations.">
+              <h3>Case Review & Documentation</h3>
+              <p>Clear written rationale + audit-ready trails</p>
+            </div>
+            <div class="mini" data-tip="Finding exceptions early prevents downstream compliance issues.">
+              <h3>Verification & Exception Identification</h3>
+              <p>Consistent review logic, correct escalation</p>
+            </div>
+            <div class="mini" data-tip="Recons + variance checks are the heartbeat of reliable reporting.">
+              <h3>Reconciliations & Variance Analysis</h3>
+              <p>Accurate, methodical, deadline-driven</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card pad">
+          <div class="title">Tools</div>
+          <div class="muted" style="margin-top:6px">Practical, job-ready stack.</div>
+
+          <div class="list" style="margin-top:12px">
+            <div class="mini" data-tip="Pivot tables + Power Query = quick insights from messy operational data.">
+              <h3>Excel</h3>
+              <p>Pivot Tables • XLOOKUP • SUMIFS • Power Query</p>
+            </div>
+            <div class="mini" data-tip="Great for prototyping analysis and building simple detection logic.">
+              <h3>Python (Basic)</h3>
+              <p>Data analysis foundations</p>
+            </div>
+            <div class="mini" data-tip="Useful for stakeholder updates and quick trend reporting.">
+              <h3>Power BI / SQL / JIRA</h3>
+              <p>Basics • reporting • defect / workflow tracking</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION / CERTS -->
+    <section class="section" id="education">
+      <div class="sectionHead">
+        <h2>Education & Certifications</h2>
+        <div class="muted">Compact and scannable</div>
+      </div>
+
+      <div class="grid">
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="title">MSc Financial Technology — Dublin Business School</div>
+              <div class="meta">Sep 2024 – Sep 2025 • (Target: 1:1)</div>
+            </div>
+          </div>
+          <div class="tagRow">
+            <span class="tag">Financial Crime & AML</span><span class="tag">Cybersecurity</span><span class="tag">Risk & Regulation</span><span class="tag">Data Analytics</span>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="title">Bachelor of Commerce — Bengaluru North University</div>
+              <div class="meta">Jun 2018 – Apr 2021 • (1:1)</div>
+            </div>
+          </div>
+          <div class="tagRow">
+            <span class="tag">Accounting</span><span class="tag">Taxation</span>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="title">Certifications</div>
+              <div class="meta">IB M • University of London • ACAMS</div>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Python for Data Analysis — IBM</li>
+            <li>RegTech Innovation — University of London</li>
+            <li>Financial Crime Compliance Fundamentals — ACAMS</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="row">
+            <div>
+              <div class="title">What I’m looking for</div>
+              <div class="meta">Dublin • Entry/Junior roles</div>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Junior Business Analyst • Operations Analyst • Compliance Analyst</li>
+            <li>FinTech / Financial Services • risk, controls, and reporting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="sectionHead">
+        <h2>Contact</h2>
+        <div class="muted">Update these to your preferred details</div>
+      </div>
+
+      <div class="card pad">
+        <div class="grid" style="grid-template-columns: 1.1fr .9fr;">
+          <div>
+            <div class="title">Let’s talk.</div>
+            <p class="sub" style="margin-top:6px">
+              If you’re hiring for a role that needs <b>clean documentation</b>, <b>strong operational judgement</b>,
+              and <b>data-driven reporting</b>, I’d love to connect.
+            </p>
+
+            <div class="ctaRow">
+              <!-- IMPORTANT: Update email if needed -->
+              <a class="pill primary" href="mailto:asfiyafirdose19.ir@gmail.com?subject=Hello%20Asfiya%20—%20Portfolio">Email me</a>
+              <a class="pill ghost" href="https://linkedin.com/in/asfiya-firdose" target="_blank" rel="noreferrer">LinkedIn</a>
+              <button class="pill ghost" id="downloadBtn" type="button">Download CV (print)</button>
+            </div>
+          </div>
+
+          <div class="item" style="height:100%;">
+            <div class="title">Contact card</div>
+            <div class="muted" style="margin-top:6px; font-weight:700">
+              Email: <span id="emailText">asfiyafirdose19.ir@gmail.com</span><br/>
+              Location: Dublin, Ireland<br/>
+              Status: Stamp 1G
+            </div>
+            <div class="tagRow" style="margin-top:10px">
+              <span class="tag">Open to roles</span><span class="tag">Interview-ready</span><span class="tag">Portfolio</span>
+            </div>
+            <p class="muted" style="margin-top:10px; line-height:1.55">
+              Tip: press <span class="kbd">Copy Contact</span> in the top bar to instantly copy details.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer" style="margin-top:18px">
+      <div class="muted" style="font-weight:750">
+        Built as a single-file site • Clean, fast, and easy to host.
+      </div>
+      <div class="muted" style="font-weight:750">
+        Shortcuts: <span class="kbd">/</span> search • <span class="kbd">G</span> projects • <span class="kbd">T</span> theme
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="sr" id="srStatus"></div>
+
+  <script>
+    // ========= Data (edit these if you want) =========
+    const signals = [
+      { title: "Risk & Controls", desc: "I spot control gaps + document clear outcomes.", tone: "compliance" },
+      { title: "Audit-Ready Writing", desc: "Case notes that survive reviews + escalations.", tone: "compliance" },
+      { title: "Excel Power", desc: "Trends, variances, and clean dashboards.", tone: "data" },
+      { title: "Python Prototyping", desc: "Simple detection logic & structured summaries.", tone: "data" },
+      { title: "Delivery Mindset", desc: "SLA-driven, consistent, reliable execution.", tone: "product" },
+    ];
+
+    // ========= Helpers =========
+    const $ = (q, el=document) => el.querySelector(q);
+    const $$ = (q, el=document) => Array.from(el.querySelectorAll(q));
+
+    const toast = (msg) => {
+      const t = $("#toast");
+      const sr = $("#srStatus");
+      t.textContent = msg;
+      sr.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
+    };
+
+    const smoothTo = (id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+
+    // ========= Signal Board Render =========
+    const renderSignals = () => {
+      const list = $("#signalList");
+      list.innerHTML = "";
+      signals.forEach((s, idx) => {
+        const div = document.createElement("button");
+        div.type = "button";
+        div.className = "item";
+        div.style.textAlign = "left";
+        div.style.cursor = "pointer";
+        div.innerHTML = `
+          <div class="row">
+            <div>
+              <div class="title">${s.title}</div>
+              <div class="meta">${s.tone.toUpperCase()}</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Click</span>
+            </div>
+          </div>
+          <div class="muted" style="margin-top:8px">${s.desc}</div>
+        `;
+        div.addEventListener("click", () => {
+          // smart action: jump + filter based on tone
+          setFilter(s.tone);
+          toast(\`Filtered: \${s.tone}\`);
+          smoothTo("projects");
+        });
+        list.appendChild(div);
+      });
+    };
+
+    // ========= Project expand/collapse =========
+    const bindProjectToggles = () => {
+      $$(".project").forEach(card => {
+        const details = $(".details", card);
+        const toggle = () => {
+          const isHidden = details.hasAttribute("hidden");
+          if (isHidden) details.removeAttribute("hidden");
+          else details.setAttribute("hidden", "");
+          toast(isHidden ? "Expanded project" : "Collapsed project");
+        };
+        card.addEventListener("click", (e) => {
+          // avoid toggling if user selects text
+          if (window.getSelection?.().toString()) return;
+          toggle();
+        });
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggle();
+          }
+        });
+      });
+    };
+
+    // ========= Filter chips =========
+    let currentFilter = "all";
+    const setFilter = (f) => {
+      currentFilter = f;
+      $$(".chip").forEach(c => c.classList.toggle("active", c.dataset.filter === f));
+      $$(".project").forEach(p => {
+        const tags = (p.dataset.tags || "").split(",").map(x=>x.trim());
+        const show = (f === "all") || tags.includes(f);
+        p.style.display = show ? "" : "none";
+      });
+    };
+
+    // ========= Mini tilt effect =========
+    const bindTilt = () => {
+      const cards = $$("[data-tilt]");
+      cards.forEach(el => {
+        const onMove = (e) => {
+          const r = el.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - .5;
+          const y = (e.clientY - r.top) / r.height - .5;
+          el.style.transform = `translateY(-2px) rotateX(${(-y*6).toFixed(2)}deg) rotateY(${(x*8).toFixed(2)}deg)`;
+        };
+        const reset = () => { el.style.transform = ""; };
+        el.addEventListener("mousemove", onMove);
+        el.addEventListener("mouseleave", reset);
+      });
+    };
+
+    // ========= Tooltips =========
+    const bindTips = () => {
+      $$("[data-tip]").forEach(el => {
+        el.addEventListener("mouseenter", () => toast(el.dataset.tip));
+      });
+    };
+
+    // ========= Search overlay (press /) =========
+    const makeSearch = () => {
+      const overlay = document.createElement("div");
+      overlay.style.position="fixed";
+      overlay.style.inset="0";
+      overlay.style.background="rgba(0,0,0,.55)";
+      overlay.style.backdropFilter="blur(10px)";
+      overlay.style.display="none";
+      overlay.style.zIndex="999";
+      overlay.innerHTML = `
+        <div style="max-width:720px;margin:16vh auto 0;padding:0 14px;">
+          <div class="card pad" style="border-radius:28px;">
+            <div class="row">
+              <div>
+                <div class="title">Quick Search</div>
+                <div class="muted">Type to jump (experience, projects, skills, contact)</div>
+              </div>
+              <button class="pill ghost" id="closeSearch" type="button">Esc</button>
+            </div>
+            <div style="margin-top:12px;">
+              <input id="q" placeholder="Try: projects, skills, contact…" autocomplete="off"
+                style="width:100%;padding:14px 14px;border-radius:16px;border:1px solid var(--line);
+                       background:rgba(255,255,255,.03);color:var(--text);font:inherit;font-weight:750;" />
+              <div id="results" class="list" style="margin-top:12px;"></div>
+            </div>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(overlay);
+
+      const show = () => { overlay.style.display="block"; $("#q", overlay).focus(); render(""); };
+      const hide = () => { overlay.style.display="none"; };
+
+      const targets = [
+        { key:"experience", label:"Experience", id:"work" },
+        { key:"projects", label:"Projects", id:"projects" },
+        { key:"skills", label:"Skills", id:"skills" },
+        { key:"education", label:"Education & Certifications", id:"education" },
+        { key:"contact", label:"Contact", id:"contact" },
+      ];
+
+      const render = (q) => {
+        const r = $("#results", overlay);
+        r.innerHTML = "";
+        const qn = q.trim().toLowerCase();
+        const filtered = targets.filter(t => !qn || t.key.includes(qn) || t.label.toLowerCase().includes(qn));
+        filtered.forEach(t => {
+          const btn = document.createElement("button");
+          btn.type="button";
+          btn.className="item";
+          btn.style.textAlign="left";
+          btn.style.cursor="pointer";
+          btn.innerHTML = `<div class="row"><div><div class="title">${t.label}</div><div class="meta">Jump to section</div></div><span class="tag">Enter</span></div>`;
+          btn.addEventListener("click", () => { hide(); smoothTo(t.id); toast(`Jumped to ${t.label}`); });
+          r.appendChild(btn);
+        });
+      };
+
+      $("#closeSearch", overlay).addEventListener("click", hide);
+      overlay.addEventListener("click", (e) => { if (e.target === overlay) hide(); });
+      $("#q", overlay).addEventListener("input", (e)=>render(e.target.value));
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "/" && document.activeElement?.tagName !== "INPUT" && overlay.style.display !== "block") {
+          e.preventDefault(); show();
+        } else if (e.key === "Escape" && overlay.style.display === "block") {
+          e.preventDefault(); hide();
+        } else if ((e.key === "Enter") && overlay.style.display === "block") {
+          // activate first result
+          const first = $("#results .item", overlay);
+          if (first) first.click();
+        }
+      });
+
+      return { show, hide };
+    };
+
+    // ========= Theme toggle =========
+    const setTheme = (t) => {
+      document.body.setAttribute("data-theme", t);
+      localStorage.setItem("theme", t);
+      toast(t === "light" ? "Light mode" : "Dark mode");
+    };
+
+    // ========= Copy contact =========
+    const copyContact = async () => {
+      const email = $("#emailText").textContent.trim();
+      const payload = `Asfiya Firdose\nEmail: ${email}\nLinkedIn: https://linkedin.com/in/asfiya-firdose\nLocation: Dublin, Ireland`;
+      try{
+        await navigator.clipboard.writeText(payload);
+        toast("Copied contact details");
+      }catch{
+        toast("Copy failed — your browser blocked clipboard");
+      }
+    };
+
+    // ========= Print/Download CV =========
+    const printPage = () => {
+      toast("Preparing print view…");
+      window.print();
+    };
+
+    // ========= Keyboard shortcuts =========
+    const bindHotkeys = () => {
+      window.addEventListener("keydown", (e) => {
+        if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+        if (e.key.toLowerCase() === "g") smoothTo("projects");
+        if (e.key.toLowerCase() === "t") $("#themeBtn").click();
+      });
+    };
+
+    // ========= Filter chip binding =========
+    const bindFilters = () => {
+      $$(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          setFilter(btn.dataset.filter);
+          toast(`Filtered: ${btn.dataset.filter}`);
+        });
+      });
+    };
+
+    // ========= Init =========
+    const init = () => {
+      // theme
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") setTheme(saved);
+
+      // render + bind
+      renderSignals();
+      bindProjectToggles();
+      bindFilters();
+      bindTilt();
+      bindTips();
+      makeSearch();
+      bindHotkeys();
+
+      // nav smooth scrolling
+      $$('a[href^="#"]').forEach(a=>{
+        a.addEventListener("click",(e)=>{
+          const id = a.getAttribute("href").slice(1);
+          if(!id) return;
+          e.preventDefault();
+          smoothTo(id);
+        });
+      });
+
+      $("#themeBtn").addEventListener("click", () => {
+        const cur = document.body.getAttribute("data-theme") || "dark";
+        setTheme(cur === "dark" ? "light" : "dark");
+      });
+      $("#copyBtn").addEventListener("click", copyContact);
+      $("#downloadBtn").addEventListener("click", printPage);
+
+      // Default filter
+      setFilter("all");
+    };
+
+    init();
+  </script>
+
+  <!-- JSON-LD (helps recruiters/Google understand your page) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Asfiya Firdose",
+    "address":{"@type":"PostalAddress","addressLocality":"Dublin","addressCountry":"IE"},
+    "url":"https://linkedin.com/in/asfiya-firdose",
+    "sameAs":["https://linkedin.com/in/asfiya-firdose"],
+    "jobTitle":"FinTech / Compliance / Analytics",
+    "knowsAbout":["AML","Financial Crime","Compliance","Risk","Data Analysis","Excel","Python","Power BI"]
+  }
+  </script>
+</body>
+</html>
