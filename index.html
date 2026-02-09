@@ -3,280 +3,272 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Asfiya Firdose — FinTech • Compliance • Analytics</title>
-  <meta name="description" content="Portfolio of Asfiya Firdose — FinTech MSc candidate (DBS), compliance & analytics experience (Accenture, EY), projects in fraud detection and BNPL market research." />
-  <meta name="theme-color" content="#0b0f1a" />
-
-  <!-- Open Graph (nice previews when you share the link) -->
-  <meta property="og:title" content="Asfiya Firdose — Portfolio" />
-  <meta property="og:description" content="FinTech • Compliance • Analytics | Accenture • EY | Projects: Fraud Detection, BNPL Research" />
-  <meta property="og:type" content="website" />
-
-  <!-- Fonts -->
+  <title>Asfiya Firdose</title>
+  <meta name="description" content="Asfiya Firdose — FinTech • Compliance • Analytics. Minimal, visual, interactive portfolio." />
+  <meta name="theme-color" content="#0b0f14" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root{
-      --bg: #070A12;
-      --panel: rgba(255,255,255,.06);
-      --panel2: rgba(255,255,255,.09);
-      --text: rgba(255,255,255,.92);
-      --muted: rgba(255,255,255,.66);
-      --line: rgba(255,255,255,.12);
-      --brand: #7C5CFF;
-      --brand2:#2EE59D;
-      --warn:#FFB020;
-      --shadow: 0 20px 70px rgba(0,0,0,.55);
-      --radius: 22px;
-      --radius2: 28px;
-      --max: 1120px;
+      --bg:#0a0f14;
+      --panel:rgba(255,255,255,.06);
+      --panel2:rgba(255,255,255,.10);
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.62);
+      --line:rgba(255,255,255,.12);
+      --shadow: 0 24px 90px rgba(0,0,0,.55);
+      --r:22px;
+      --r2:28px;
+      --max:1080px;
+      --a:#7c5cff;
+      --b:#2ee59d;
     }
     [data-theme="light"]{
-      --bg:#F7F8FC;
-      --panel: rgba(0,0,0,.04);
-      --panel2: rgba(0,0,0,.07);
-      --text: rgba(0,0,0,.88);
-      --muted: rgba(0,0,0,.60);
-      --line: rgba(0,0,0,.12);
-      --shadow: 0 18px 60px rgba(10,15,30,.12);
+      --bg:#f6f7fb;
+      --panel:rgba(0,0,0,.045);
+      --panel2:rgba(0,0,0,.075);
+      --text:rgba(0,0,0,.88);
+      --muted:rgba(0,0,0,.58);
+      --line:rgba(0,0,0,.12);
+      --shadow: 0 18px 70px rgba(10,15,30,.12);
     }
     *{box-sizing:border-box}
     html,body{height:100%}
     body{
       margin:0;
-      font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      background: radial-gradient(1200px 800px at 20% -10%, rgba(124,92,255,.35), transparent 55%),
-                  radial-gradient(900px 700px at 100% 10%, rgba(46,229,157,.25), transparent 60%),
-                  radial-gradient(800px 600px at 40% 110%, rgba(255,176,32,.10), transparent 55%),
-                  var(--bg);
+      font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
       color:var(--text);
+      background:
+        radial-gradient(1000px 700px at 15% -10%, rgba(124,92,255,.35), transparent 55%),
+        radial-gradient(900px 650px at 110% 10%, rgba(46,229,157,.22), transparent 60%),
+        radial-gradient(900px 700px at 40% 120%, rgba(124,92,255,.14), transparent 55%),
+        var(--bg);
       overflow-x:hidden;
     }
-    a{color:inherit; text-decoration:none}
-    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 80px}
-    .topbar{
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:18px 18px 90px}
+    .top{
       position:sticky; top:0; z-index:50;
       backdrop-filter: blur(12px);
       background: linear-gradient(to bottom, rgba(0,0,0,.35), rgba(0,0,0,0));
-      border-bottom: 1px solid rgba(255,255,255,.06);
+      border-bottom:1px solid rgba(255,255,255,.06);
     }
-    [data-theme="light"] .topbar{
+    [data-theme="light"] .top{
       background: linear-gradient(to bottom, rgba(255,255,255,.75), rgba(255,255,255,0));
-      border-bottom: 1px solid rgba(0,0,0,.06);
+      border-bottom:1px solid rgba(0,0,0,.06);
     }
     .nav{
-      max-width:var(--max); margin:0 auto; padding:14px 18px;
-      display:flex; gap:14px; align-items:center; justify-content:space-between;
+      max-width:var(--max); margin:0 auto; padding:12px 18px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
     }
-    .brand{
-      display:flex; align-items:center; gap:10px;
-      font-weight:800; letter-spacing:.2px;
+    .left{
+      display:flex; gap:10px; align-items:center;
+      min-width: 220px;
     }
-    .logo{
-      width:34px; height:34px; border-radius:12px;
+    .mark{
+      width:34px;height:34px;border-radius:14px;
       background:
-        radial-gradient(10px 10px at 30% 30%, rgba(255,255,255,.9), rgba(255,255,255,0)),
-        conic-gradient(from 210deg, var(--brand), var(--brand2), var(--brand));
-      box-shadow: 0 10px 30px rgba(124,92,255,.20);
-      position:relative;
-      overflow:hidden;
+        radial-gradient(12px 12px at 28% 30%, rgba(255,255,255,.85), rgba(255,255,255,0)),
+        conic-gradient(from 210deg, var(--a), var(--b), var(--a));
+      box-shadow: 0 14px 40px rgba(124,92,255,.20);
     }
-    .logo::after{
-      content:"";
-      position:absolute; inset:-40%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
-      transform: rotate(25deg);
-      animation: sheen 4.2s infinite;
-    }
-    @keyframes sheen{
-      0%{transform:translateX(-60%) rotate(25deg)}
-      45%{transform:translateX(60%) rotate(25deg)}
-      100%{transform:translateX(60%) rotate(25deg)}
-    }
-    .navlinks{display:flex; gap:14px; align-items:center; flex-wrap:wrap; justify-content:flex-end}
+    .name{font-weight:900; letter-spacing:-.2px; line-height:1.05}
+    .role{font-size:12px; color:var(--muted); font-weight:750}
+    .links{display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:flex-end}
     .pill{
-      padding:10px 12px; border-radius:999px;
       border:1px solid var(--line);
       background: rgba(255,255,255,.03);
       color:var(--muted);
-      font-weight:650;
-      transition:.2s transform,.2s background,.2s color,.2s border-color;
+      padding:9px 12px;
+      border-radius:999px;
+      font-weight:800;
+      transition:.18s transform,.18s background,.18s color,.18s border-color;
       cursor:pointer;
       user-select:none;
       white-space:nowrap;
     }
-    .pill:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); color:var(--text); border-color: rgba(255,255,255,.22)}
     [data-theme="light"] .pill{background: rgba(0,0,0,.02)}
+    .pill:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); color:var(--text); border-color: rgba(255,255,255,.22)}
     .pill.primary{
-      background: linear-gradient(90deg, rgba(124,92,255,.25), rgba(46,229,157,.18));
-      color: var(--text);
-      border-color: rgba(124,92,255,.35);
+      color:var(--text);
+      border-color: rgba(124,92,255,.36);
+      background: linear-gradient(90deg, rgba(124,92,255,.22), rgba(46,229,157,.12));
     }
-    .pill.primary:hover{border-color: rgba(46,229,157,.42)}
+
+    /* hero */
     .hero{
-      padding:44px 0 24px;
+      padding:34px 0 18px;
       display:grid;
-      grid-template-columns: 1.25fr .75fr;
-      gap:18px;
+      grid-template-columns: 1.2fr .8fr;
+      gap:14px;
       align-items:stretch;
     }
-    @media (max-width: 920px){
-      .hero{grid-template-columns:1fr; padding-top:26px}
-    }
+    @media (max-width:920px){ .hero{grid-template-columns:1fr} }
+
     .card{
       border:1px solid var(--line);
-      border-radius: var(--radius2);
+      border-radius: var(--r2);
       background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
       box-shadow: var(--shadow);
       overflow:hidden;
       position:relative;
     }
     [data-theme="light"] .card{
-      background: linear-gradient(180deg, rgba(255,255,255,.80), rgba(255,255,255,.55));
+      background: linear-gradient(180deg, rgba(255,255,255,.80), rgba(255,255,255,.58));
     }
-    .card.pad{padding:22px}
-    .kicker{
-      display:flex; gap:10px; flex-wrap:wrap; align-items:center;
-      color:var(--muted);
-      font-weight:650;
-      font-size:14px;
-    }
-    .dot{
-      width:10px; height:10px; border-radius:99px;
-      background: var(--brand2);
-      box-shadow: 0 0 0 6px rgba(46,229,157,.13);
-    }
-    h1{
-      margin:14px 0 8px;
-      font-size: clamp(34px, 4.2vw, 52px);
-      line-height:1.02;
-      letter-spacing:-.8px;
+    .pad{padding:20px}
+    .big{
+      font-size: clamp(34px, 5.1vw, 64px);
+      letter-spacing: -1px;
+      line-height: .98;
+      margin: 6px 0 10px;
+      font-weight: 900;
     }
     .sub{
       margin:0;
       color:var(--muted);
-      font-size: 16px;
+      font-size: 15px;
       line-height: 1.55;
-      max-width: 62ch;
+      max-width: 64ch;
+      font-weight: 650;
     }
-    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-    .ghost{
-      background: rgba(255,255,255,.03);
-      border-color: rgba(255,255,255,.14);
-      color: var(--text);
-    }
-    .ghost:hover{background: rgba(255,255,255,.06)}
-    .split{
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:12px;
-    }
-    .mini{
-      padding:16px;
+    .stack{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+    .tag{
       border:1px solid var(--line);
-      border-radius: var(--radius);
       background: rgba(255,255,255,.03);
-      transition: .18s transform, .18s background, .18s border-color;
-    }
-    .mini:hover{transform: translateY(-2px); background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.22)}
-    [data-theme="light"] .mini{background: rgba(0,0,0,.02)}
-    .mini h3{margin:0 0 6px; font-size:14px; color:var(--muted); font-weight:800; letter-spacing:.25px; text-transform:uppercase}
-    .mini p{margin:0; font-weight:750}
-    .grid{
-      margin-top:16px;
-      display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap:14px;
-    }
-    @media (max-width: 860px){ .grid{grid-template-columns:1fr} }
-    .section{
-      margin-top:18px;
-      padding-top:18px;
-    }
-    .sectionHead{
-      display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap;
-      margin-bottom:12px;
-    }
-    .sectionHead h2{
-      margin:0;
-      font-size: 18px;
-      letter-spacing:-.2px;
-    }
-    .muted{color:var(--muted)}
-    .chips{display:flex; gap:8px; flex-wrap:wrap}
-    .chip{
-      padding:8px 10px;
-      border-radius:999px;
-      background: rgba(255,255,255,.04);
-      border:1px solid var(--line);
-      font-weight:700;
       color:var(--muted);
-      cursor:pointer;
-      transition:.18s transform,.18s background,.18s color,.18s border-color;
+      padding:7px 10px;
+      border-radius:999px;
+      font-weight:850;
+      font-size:12px;
+      letter-spacing:.1px;
     }
-    .chip:hover{transform: translateY(-1px); background: rgba(255,255,255,.06); color:var(--text); border-color: rgba(255,255,255,.22)}
-    .chip.active{
-      color: var(--text);
-      border-color: rgba(124,92,255,.42);
-      background: linear-gradient(90deg, rgba(124,92,255,.22), rgba(46,229,157,.12));
+
+    /* work list */
+    .section{padding-top:14px; margin-top:14px}
+    .sectionHead{
+      display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;
+      margin-bottom:10px;
     }
-    .list{display:grid; gap:12px}
-    .item{
-      padding:16px;
-      border-radius: var(--radius);
+    h2{margin:0; font-size:14px; letter-spacing:.22px; text-transform:uppercase; color:var(--muted)}
+    .hint{color:var(--muted); font-weight:700; font-size:13px}
+    .list{display:grid; gap:10px}
+
+    .row{
       border:1px solid var(--line);
       background: rgba(255,255,255,.03);
+      border-radius: var(--r);
+      padding:14px 14px;
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+      cursor:pointer;
+      transition:.18s transform,.18s background,.18s border-color;
       position:relative;
       overflow:hidden;
     }
-    .item::before{
+    .row::before{
       content:"";
       position:absolute; inset:-2px;
-      background: radial-gradient(900px 240px at 10% 10%, rgba(124,92,255,.20), transparent 45%),
-                  radial-gradient(700px 220px at 70% 0%, rgba(46,229,157,.14), transparent 45%);
+      background:
+        radial-gradient(900px 240px at 10% 10%, rgba(124,92,255,.22), transparent 45%),
+        radial-gradient(700px 220px at 70% 0%, rgba(46,229,157,.14), transparent 45%);
       opacity:0;
       transition:.22s opacity;
     }
-    .item:hover::before{opacity:1}
-    .item > *{position:relative}
-    .row{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap}
-    .title{font-weight:900; letter-spacing:-.2px}
-    .meta{color:var(--muted); font-weight:700; font-size:13px}
-    .bullets{margin:10px 0 0; padding-left:18px; color:var(--muted); line-height:1.55}
-    .bullets li{margin:4px 0}
-    .tagRow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
-    .tag{
-      font-size:12px;
+    .row:hover::before{opacity:1}
+    .row:hover{transform: translateY(-1px); background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.22)}
+    .row > *{position:relative}
+    .leftCol{min-width:0}
+    .title{font-weight:900; letter-spacing:-.2px; margin-bottom:4px}
+    .meta{color:var(--muted); font-weight:750; font-size:13px}
+    .rightCol{display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end}
+    .chip{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
       padding:6px 8px;
       border-radius:999px;
-      border:1px solid var(--line);
-      color: var(--muted);
-      background: rgba(255,255,255,.03);
-      font-weight:800;
+      font-weight:850;
+      font-size:12px;
+      white-space:nowrap;
     }
-    .footer{
-      margin-top:22px;
-      padding:18px;
+
+    /* modal */
+    .modalBg{
+      position:fixed; inset:0; z-index:200;
+      background: rgba(0,0,0,.55);
+      backdrop-filter: blur(10px);
+      display:none;
+      padding: 18px;
+    }
+    [data-theme="light"] .modalBg{background: rgba(0,0,0,.25)}
+    .modal{
+      max-width: 860px;
+      margin: 8vh auto 0;
+      border-radius: 28px;
       border:1px solid var(--line);
-      border-radius: var(--radius2);
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    [data-theme="light"] .modal{
+      background: linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.75));
+    }
+    .modalHead{
+      padding:16px 18px;
+      display:flex; justify-content:space-between; align-items:flex-start; gap:12px;
+      border-bottom:1px solid var(--line);
+    }
+    .x{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius: 999px;
+      font-weight:900;
+      cursor:pointer;
+    }
+    .modalBody{padding:18px}
+    .k{display:grid; gap:10px; margin-top:10px}
+    .kv{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: 18px;
+      padding:12px 12px;
+    }
+    .kv b{display:block; font-size:12px; color:var(--muted); letter-spacing:.22px; text-transform:uppercase}
+    .kv span{display:block; margin-top:4px; font-weight:850; letter-spacing:-.1px}
+    .two{display:grid; grid-template-columns: 1fr 1fr; gap:10px}
+    @media (max-width:720px){ .two{grid-template-columns:1fr} }
+
+    /* footer/contact */
+    .footer{
+      margin-top:16px;
+      border:1px solid var(--line);
+      border-radius: var(--r2);
+      padding:16px;
       background: rgba(255,255,255,.03);
       display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center;
     }
+    .small{color:var(--muted); font-weight:750; font-size:13px; line-height:1.45}
     .kbd{
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size:12px;
-      padding:3px 7px;
-      border-radius:8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
       border:1px solid var(--line);
       background: rgba(255,255,255,.03);
-      color: var(--muted);
+      color:var(--muted);
+      padding:2px 6px;
+      border-radius: 8px;
+      font-size:12px;
+      font-weight:800;
     }
     .toast{
       position:fixed;
       left:50%;
-      bottom:20px;
+      bottom:18px;
       transform: translateX(-50%) translateY(18px);
       opacity:0;
       padding:10px 12px;
@@ -285,337 +277,124 @@
       background: rgba(10,12,18,.72);
       backdrop-filter: blur(10px);
       color: rgba(255,255,255,.92);
-      font-weight:750;
+      font-weight:850;
       box-shadow: var(--shadow);
       transition: .25s transform, .25s opacity;
-      z-index:100;
+      z-index:300;
       pointer-events:none;
     }
     [data-theme="light"] .toast{background: rgba(255,255,255,.85); color: rgba(0,0,0,.85)}
     .toast.show{opacity:1; transform: translateX(-50%) translateY(0)}
-    .sr{position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;}
+
+    /* subtle scroll indicator */
+    .progress{
+      position:fixed; top:0; left:0; height:2px; z-index:999;
+      width:0%;
+      background: linear-gradient(90deg, rgba(124,92,255,.95), rgba(46,229,157,.9));
+      box-shadow: 0 0 18px rgba(124,92,255,.35);
+    }
   </style>
 </head>
 
 <body data-theme="dark">
-  <div class="topbar">
+  <div class="progress" id="progress"></div>
+
+  <header class="top">
     <div class="nav">
-      <div class="brand" role="banner" aria-label="Site header">
-        <div class="logo" aria-hidden="true"></div>
+      <div class="left">
+        <div class="mark" aria-hidden="true"></div>
         <div>
-          <div style="font-size:14px; color:var(--muted); font-weight:800; letter-spacing:.2px">ASFIYA FIRDOSE</div>
-          <div style="font-size:12px; color:var(--muted); font-weight:700">FinTech • Compliance • Analytics</div>
+          <div class="name">Asfiya Firdose</div>
+          <div class="role">FinTech • Compliance • Analytics</div>
         </div>
       </div>
 
-      <div class="navlinks" role="navigation" aria-label="Primary">
-        <a class="pill" href="#work">Experience</a>
+      <nav class="links" aria-label="Primary">
+        <a class="pill" href="#work">Work</a>
         <a class="pill" href="#projects">Projects</a>
-        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#about">About</a>
         <a class="pill" href="#contact">Contact</a>
-        <button class="pill ghost" id="themeBtn" type="button" aria-label="Toggle theme">🌙 / ☀️</button>
-        <button class="pill primary" id="copyBtn" type="button">Copy Contact</button>
-      </div>
+        <button class="pill" id="themeBtn" type="button">🌙 / ☀️</button>
+        <button class="pill primary" id="copyBtn" type="button">Copy</button>
+      </nav>
     </div>
-  </div>
+  </header>
 
   <main class="wrap">
     <!-- HERO -->
     <section class="hero" id="top">
       <div class="card pad">
-        <div class="kicker">
-          <span class="dot" aria-hidden="true"></span>
-          <span>MSc Financial Technology (DBS) • Compliance & Analytics</span>
-          <span class="kbd" title="Try keyboard shortcuts">Press <b>/</b> to search</span>
-        </div>
-
-        <h1>Building safer financial systems—<br/>with data, controls, and clarity.</h1>
-
+        <div class="big">Calm in complexity.<br/>Precise by design.</div>
         <p class="sub">
-          I’m <b>Asfiya Firdose</b>, a FinTech MSc candidate in Dublin with experience across
-          <b>case review & documentation</b>, <b>risk alert handling</b>, <b>reconciliations</b>, and <b>audit-ready reporting</b>
-          (Accenture • EY). I love turning messy operational signals into clean decisions.
+          I work where finance, risk, and systems meet.<br/>
+          Clean decisions. Clear documentation.
         </p>
 
-        <div class="ctaRow">
-          <a class="pill primary" href="#projects">See my work</a>
-          <a class="pill ghost" href="#work">View experience</a>
-          <a class="pill ghost" href="#contact">Hire / collaborate</a>
+        <div class="stack" aria-label="Highlights">
+          <span class="tag">Dublin</span>
+          <span class="tag">Stamp 1G</span>
+          <span class="tag">MSc FinTech (DBS)</span>
+          <span class="tag">Accenture • EY</span>
         </div>
 
-        <div class="grid" style="margin-top:18px;">
-          <div class="mini" data-tilt>
-            <h3>Current Focus</h3>
-            <p>Financial Crime, AML, Risk & Regulation</p>
-          </div>
-          <div class="mini" data-tilt>
-            <h3>Signature Strength</h3>
-            <p>Audit-ready documentation + crisp written rationale</p>
-          </div>
-          <div class="mini" data-tilt>
-            <h3>Best Tools</h3>
-            <p>Excel, Python (data), Power BI, SQL (basic), JIRA</p>
-          </div>
-          <div class="mini" data-tilt>
-            <h3>Based In</h3>
-            <p>Dublin, Ireland • Stamp 1G</p>
-          </div>
+        <div class="stack" style="margin-top:12px">
+          <a class="pill primary" href="#projects">See work</a>
+          <a class="pill" href="#contact">Hire me</a>
+          <button class="pill" id="openCmd" type="button">Command <span class="kbd">/</span></button>
         </div>
       </div>
 
-      <!-- Right column: interactive “Signal Board” -->
-      <aside class="card pad" aria-label="Interactive signal board">
+      <aside class="card pad">
         <div class="sectionHead" style="margin-bottom:10px">
-          <h2 style="margin:0">Signal Board</h2>
-          <div class="muted" style="font-weight:750; font-size:13px">interactive • clickable</div>
+          <h2>Now</h2>
+          <div class="hint">click to open</div>
         </div>
 
-        <div class="list" id="signalList" style="margin-top:8px">
-          <!-- injected by JS -->
-        </div>
+        <div class="list" id="nowList"></div>
 
-        <div class="footer" style="margin-top:14px">
-          <div>
-            <div style="font-weight:900">Quick actions</div>
-            <div class="muted" style="font-weight:700; font-size:13px">Try: click a signal • filter projects</div>
-          </div>
-          <div class="chips">
-            <button class="chip active" data-filter="all" type="button">All</button>
-            <button class="chip" data-filter="compliance" type="button">Compliance</button>
-            <button class="chip" data-filter="data" type="button">Data</button>
-            <button class="chip" data-filter="product" type="button">Delivery</button>
+        <div class="footer" style="margin-top:12px">
+          <div class="small">
+            Shortcuts: <span class="kbd">/</span> command • <span class="kbd">T</span> theme • <span class="kbd">Esc</span> close
           </div>
         </div>
       </aside>
     </section>
 
-    <!-- EXPERIENCE -->
+    <!-- WORK -->
     <section class="section" id="work">
       <div class="sectionHead">
-        <h2>Experience</h2>
-        <div class="muted">Hover for highlight • built from your CV</div>
+        <h2>Work</h2>
+        <div class="hint">minimal. measurable. real.</div>
       </div>
-
-      <div class="list">
-        <article class="item">
-          <div class="row">
-            <div>
-              <div class="title">Supervisor (Part-time) — Best Menswear, Dublin</div>
-              <div class="meta">Dec 2024 – Present</div>
-            </div>
-            <div class="tagRow">
-              <span class="tag">Operations</span><span class="tag">KPI reporting</span><span class="tag">Reconciliations</span>
-            </div>
-          </div>
-          <ul class="bullets">
-            <li>Oversee daily store operations including cash handling, refunds, and end-of-day reconciliations.</li>
-            <li>Prepare daily/weekly sales and KPI reports in Excel, tracking trends and variances.</li>
-            <li>Investigate discrepancies and exceptions, ensuring accurate records and timely resolution.</li>
-            <li>Act as escalation point during shifts, maintaining procedures and service standards.</li>
-          </ul>
-        </article>
-
-        <article class="item">
-          <div class="row">
-            <div>
-              <div class="title">Tax Analyst (Finance Operations & Reporting) — Ernst & Young (EY), India</div>
-              <div class="meta">Oct 2023 – May 2024</div>
-            </div>
-            <div class="tagRow">
-              <span class="tag">Reconciliations</span><span class="tag">Variance analysis</span><span class="tag">Audit schedules</span>
-            </div>
-          </div>
-          <ul class="bullets">
-            <li>Reviewed trial balances and general ledger extracts to support tax compliance and regulatory reporting.</li>
-            <li>Performed reconciliations and variance analysis to identify anomalies and data integrity issues.</li>
-            <li>Prepared structured workpapers and audit schedules aligned to internal controls.</li>
-            <li>Responded to audit queries with clear explanations and supporting evidence.</li>
-          </ul>
-        </article>
-
-        <article class="item">
-          <div class="row">
-            <div>
-              <div class="title">Trust & Safety Associate (Team Lead) — Accenture, India</div>
-              <div class="meta">Jan 2022 – Sep 2023</div>
-            </div>
-            <div class="tagRow">
-              <span class="tag">Case review</span><span class="tag">Risk alerts</span><span class="tag">SLA</span><span class="tag">Documentation</span>
-            </div>
-          </div>
-          <ul class="bullets">
-            <li>Conducted high-volume case reviews involving user accounts, transactions, and related data.</li>
-            <li>Performed verification/validation checks aligned with internal policies and escalation thresholds.</li>
-            <li>Reviewed risk-related alerts and flagged activity using internal tools with consistent review logic.</li>
-            <li>Maintained detailed case notes and rationales for audit-ready documentation and SLA adherence.</li>
-            <li>Analysed repeat issues and control gaps with quality/policy teams to improve processes.</li>
-          </ul>
-        </article>
-      </div>
+      <div class="list" id="workList"></div>
     </section>
 
     <!-- PROJECTS -->
     <section class="section" id="projects">
       <div class="sectionHead">
         <h2>Projects</h2>
-        <div class="muted">Filter using the chips above • click cards to expand</div>
+        <div class="hint">selected</div>
       </div>
-
-      <div class="list" id="projectList">
-        <article class="item project" data-tags="data,compliance" tabindex="0" role="button" aria-label="Open project details">
-          <div class="row">
-            <div>
-              <div class="title">FinSec — AI-Powered Fraud Detection Platform (Academic)</div>
-              <div class="meta">Python • anomaly flagging • risk-scoring • GDPR-aware handling</div>
-            </div>
-            <div class="tagRow">
-              <span class="tag">Data</span><span class="tag">Fraud</span><span class="tag">Risk scoring</span>
-            </div>
-          </div>
-          <div class="muted" style="margin-top:10px">
-            Built a prototype to analyze transactional data, flag anomalies, and output structured alert summaries.
-            <span class="kbd">Click / Enter</span>
-          </div>
-          <div class="details" hidden>
-            <ul class="bullets">
-              <li>Designed simple alert outputs with structured summaries for investigation workflows.</li>
-              <li>Implemented basic risk-scoring logic for prioritisation.</li>
-              <li>Kept secure handling in mind (GDPR-aware access control approach).</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="item project" data-tags="compliance,product" tabindex="0" role="button" aria-label="Open project details">
-          <div class="row">
-            <div>
-              <div class="title">BNPL Market Research — Ireland (2025)</div>
-              <div class="meta">Regulatory • compliance • consumer protection • AML implications</div>
-            </div>
-            <div class="tagRow">
-              <span class="tag">Compliance</span><span class="tag">Research</span><span class="tag">BNPL</span>
-            </div>
-          </div>
-          <div class="muted" style="margin-top:10px">
-            Researched BNPL providers in Ireland, summarizing regulatory considerations and risk implications.
-            <span class="kbd">Click / Enter</span>
-          </div>
-          <div class="details" hidden>
-            <ul class="bullets">
-              <li>Mapped key compliance risks and market practices.</li>
-              <li>Summarized consumer protection themes and AML considerations in digital lending models.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
+      <div class="list" id="projectList"></div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="section" id="skills">
+    <!-- ABOUT -->
+    <section class="section" id="about">
       <div class="sectionHead">
-        <h2>Skills Snapshot</h2>
-        <div class="muted">Hover to see “why it matters”</div>
+        <h2>About</h2>
+        <div class="hint">two lines</div>
       </div>
 
-      <div class="grid">
-        <div class="card pad">
-          <div class="title">Core Strengths</div>
-          <div class="muted" style="margin-top:6px">What you can rely on me for.</div>
-
-          <div class="list" style="margin-top:12px">
-            <div class="mini" data-tip="Clear case notes reduce audit friction and speed up investigations.">
-              <h3>Case Review & Documentation</h3>
-              <p>Clear written rationale + audit-ready trails</p>
-            </div>
-            <div class="mini" data-tip="Finding exceptions early prevents downstream compliance issues.">
-              <h3>Verification & Exception Identification</h3>
-              <p>Consistent review logic, correct escalation</p>
-            </div>
-            <div class="mini" data-tip="Recons + variance checks are the heartbeat of reliable reporting.">
-              <h3>Reconciliations & Variance Analysis</h3>
-              <p>Accurate, methodical, deadline-driven</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="card pad">
-          <div class="title">Tools</div>
-          <div class="muted" style="margin-top:6px">Practical, job-ready stack.</div>
-
-          <div class="list" style="margin-top:12px">
-            <div class="mini" data-tip="Pivot tables + Power Query = quick insights from messy operational data.">
-              <h3>Excel</h3>
-              <p>Pivot Tables • XLOOKUP • SUMIFS • Power Query</p>
-            </div>
-            <div class="mini" data-tip="Great for prototyping analysis and building simple detection logic.">
-              <h3>Python (Basic)</h3>
-              <p>Data analysis foundations</p>
-            </div>
-            <div class="mini" data-tip="Useful for stakeholder updates and quick trend reporting.">
-              <h3>Power BI / SQL / JIRA</h3>
-              <p>Basics • reporting • defect / workflow tracking</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDUCATION / CERTS -->
-    <section class="section" id="education">
-      <div class="sectionHead">
-        <h2>Education & Certifications</h2>
-        <div class="muted">Compact and scannable</div>
-      </div>
-
-      <div class="grid">
-        <div class="item">
-          <div class="row">
-            <div>
-              <div class="title">MSc Financial Technology — Dublin Business School</div>
-              <div class="meta">Sep 2024 – Sep 2025 • (Target: 1:1)</div>
-            </div>
-          </div>
-          <div class="tagRow">
-            <span class="tag">Financial Crime & AML</span><span class="tag">Cybersecurity</span><span class="tag">Risk & Regulation</span><span class="tag">Data Analytics</span>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="row">
-            <div>
-              <div class="title">Bachelor of Commerce — Bengaluru North University</div>
-              <div class="meta">Jun 2018 – Apr 2021 • (1:1)</div>
-            </div>
-          </div>
-          <div class="tagRow">
-            <span class="tag">Accounting</span><span class="tag">Taxation</span>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="row">
-            <div>
-              <div class="title">Certifications</div>
-              <div class="meta">IB M • University of London • ACAMS</div>
-            </div>
-          </div>
-          <ul class="bullets">
-            <li>Python for Data Analysis — IBM</li>
-            <li>RegTech Innovation — University of London</li>
-            <li>Financial Crime Compliance Fundamentals — ACAMS</li>
-          </ul>
-        </div>
-
-        <div class="item">
-          <div class="row">
-            <div>
-              <div class="title">What I’m looking for</div>
-              <div class="meta">Dublin • Entry/Junior roles</div>
-            </div>
-          </div>
-          <ul class="bullets">
-            <li>Junior Business Analyst • Operations Analyst • Compliance Analyst</li>
-            <li>FinTech / Financial Services • risk, controls, and reporting</li>
-          </ul>
+      <div class="card pad">
+        <p class="sub" style="font-size:16px">
+          I’m a FinTech MSc candidate who loves clean systems and sharp writing.<br/>
+          If it’s messy, I’ll make it clear.
+        </p>
+        <div class="stack" style="margin-top:12px">
+          <span class="tag">AML / Financial Crime</span>
+          <span class="tag">Controls & Documentation</span>
+          <span class="tag">Reporting</span>
+          <span class="tag">Excel • Power BI • Python (basic)</span>
         </div>
       </div>
     </section>
@@ -624,315 +403,274 @@
     <section class="section" id="contact">
       <div class="sectionHead">
         <h2>Contact</h2>
-        <div class="muted">Update these to your preferred details</div>
+        <div class="hint">fast</div>
       </div>
 
-      <div class="card pad">
-        <div class="grid" style="grid-template-columns: 1.1fr .9fr;">
-          <div>
-            <div class="title">Let’s talk.</div>
-            <p class="sub" style="margin-top:6px">
-              If you’re hiring for a role that needs <b>clean documentation</b>, <b>strong operational judgement</b>,
-              and <b>data-driven reporting</b>, I’d love to connect.
-            </p>
-
-            <div class="ctaRow">
-              <!-- IMPORTANT: Update email if needed -->
-              <a class="pill primary" href="mailto:asfiyafirdose19.ir@gmail.com?subject=Hello%20Asfiya%20—%20Portfolio">Email me</a>
-              <a class="pill ghost" href="https://linkedin.com/in/asfiya-firdose" target="_blank" rel="noreferrer">LinkedIn</a>
-              <button class="pill ghost" id="downloadBtn" type="button">Download CV (print)</button>
-            </div>
-          </div>
-
-          <div class="item" style="height:100%;">
-            <div class="title">Contact card</div>
-            <div class="muted" style="margin-top:6px; font-weight:700">
-              Email: <span id="emailText">asfiyafirdose19.ir@gmail.com</span><br/>
-              Location: Dublin, Ireland<br/>
-              Status: Stamp 1G
-            </div>
-            <div class="tagRow" style="margin-top:10px">
-              <span class="tag">Open to roles</span><span class="tag">Interview-ready</span><span class="tag">Portfolio</span>
-            </div>
-            <p class="muted" style="margin-top:10px; line-height:1.55">
-              Tip: press <span class="kbd">Copy Contact</span> in the top bar to instantly copy details.
-            </p>
-          </div>
+      <div class="footer">
+        <div class="small">
+          <b>Asfiya Firdose</b><br/>
+          <span id="emailText">asfiyafirdose1904@gmail.com</span> • Dublin
+        </div>
+        <div class="links">
+          <a class="pill primary" href="mailto:asfiyafirdose1904@gmail.com?subject=Hello%20Asfiya%20—%20Portfolio">Email</a>
+          <a class="pill" href="https://linkedin.com/in/asfiya-firdose" target="_blank" rel="noreferrer">LinkedIn</a>
+          <button class="pill" id="printBtn" type="button">Print</button>
         </div>
       </div>
     </section>
 
-    <div class="footer" style="margin-top:18px">
-      <div class="muted" style="font-weight:750">
-        Built as a single-file site • Clean, fast, and easy to host.
-      </div>
-      <div class="muted" style="font-weight:750">
-        Shortcuts: <span class="kbd">/</span> search • <span class="kbd">G</span> projects • <span class="kbd">T</span> theme
-      </div>
+    <div class="footer" style="margin-top:12px">
+      <div class="small">Designed as a single file • GitHub Pages friendly</div>
+      <div class="small">If you want: add a photo + 2 case studies for “wow”</div>
     </div>
   </main>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <div class="sr" id="srStatus"></div>
+  <!-- MODAL -->
+  <div class="modalBg" id="modalBg" role="dialog" aria-modal="true" aria-label="Details modal">
+    <div class="modal">
+      <div class="modalHead">
+        <div>
+          <div class="title" id="mTitle">Title</div>
+          <div class="meta" id="mMeta">Meta</div>
+        </div>
+        <button class="x" id="closeModal" type="button">Close <span class="kbd">Esc</span></button>
+      </div>
+      <div class="modalBody">
+        <div class="two">
+          <div class="kv"><b>Impact</b><span id="mImpact">—</span></div>
+          <div class="kv"><b>Strength</b><span id="mStrength">—</span></div>
+        </div>
+        <div class="k">
+          <div class="kv"><b>What I did</b><span id="mDid">—</span></div>
+          <div class="kv"><b>Tools</b><span id="mTools">—</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- COMMAND PALETTE -->
+  <div class="modalBg" id="cmdBg" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="modal">
+      <div class="modalHead">
+        <div>
+          <div class="title">Command</div>
+          <div class="meta">type to jump • Enter to open</div>
+        </div>
+        <button class="x" id="closeCmd" type="button">Close <span class="kbd">Esc</span></button>
+      </div>
+      <div class="modalBody">
+        <input id="cmdInput" placeholder="work, projects, about, contact…" autocomplete="off"
+          style="width:100%;padding:14px 14px;border-radius:16px;border:1px solid var(--line);
+                 background:rgba(255,255,255,.03);color:var(--text);font:inherit;font-weight:850;" />
+        <div class="list" id="cmdList" style="margin-top:12px;"></div>
+      </div>
+    </div>
+  </div>
 
   <script>
-    // ========= Data (edit these if you want) =========
-    const signals = [
-      { title: "Risk & Controls", desc: "I spot control gaps + document clear outcomes.", tone: "compliance" },
-      { title: "Audit-Ready Writing", desc: "Case notes that survive reviews + escalations.", tone: "compliance" },
-      { title: "Excel Power", desc: "Trends, variances, and clean dashboards.", tone: "data" },
-      { title: "Python Prototyping", desc: "Simple detection logic & structured summaries.", tone: "data" },
-      { title: "Delivery Mindset", desc: "SLA-driven, consistent, reliable execution.", tone: "product" },
-    ];
-
-    // ========= Helpers =========
     const $ = (q, el=document) => el.querySelector(q);
     const $$ = (q, el=document) => Array.from(el.querySelectorAll(q));
 
     const toast = (msg) => {
       const t = $("#toast");
-      const sr = $("#srStatus");
       t.textContent = msg;
-      sr.textContent = msg;
       t.classList.add("show");
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(()=>t.classList.remove("show"), 1800);
+      clearTimeout(window.__t);
+      window.__t = setTimeout(()=>t.classList.remove("show"), 1400);
     };
 
     const smoothTo = (id) => {
       const el = document.getElementById(id);
       if (!el) return;
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      el.scrollIntoView({behavior:"smooth", block:"start"});
     };
 
-    // ========= Signal Board Render =========
-    const renderSignals = () => {
-      const list = $("#signalList");
-      list.innerHTML = "";
-      signals.forEach((s, idx) => {
-        const div = document.createElement("button");
-        div.type = "button";
-        div.className = "item";
-        div.style.textAlign = "left";
-        div.style.cursor = "pointer";
-        div.innerHTML = `
-          <div class="row">
-            <div>
-              <div class="title">${s.title}</div>
-              <div class="meta">${s.tone.toUpperCase()}</div>
-            </div>
-            <div class="tagRow">
-              <span class="tag">Click</span>
-            </div>
-          </div>
-          <div class="muted" style="margin-top:8px">${s.desc}</div>
-        `;
-        div.addEventListener("click", () => {
-          // smart action: jump + filter based on tone
-          setFilter(s.tone);
-          toast(\`Filtered: \${s.tone}\`);
-          smoothTo("projects");
-        });
-        list.appendChild(div);
-      });
-    };
+    // Data (edit freely)
+    const NOW = [
+      { title:"Compliance", meta:"clarity under rules", impact:"Audit-ready documentation", strength:"sharp judgement", did:"I document decisions that hold up.", tools:"Excel • policy frameworks" },
+      { title:"Risk", meta:"signal to decision", impact:"Faster, cleaner outcomes", strength:"pattern spotting", did:"I review cases and find what matters.", tools:"Internal tools • QA mindset" },
+      { title:"Reporting", meta:"numbers, explained", impact:"reliable reconciliation", strength:"detail without noise", did:"I reconcile, investigate, and summarize.", tools:"Excel • Power BI (basic)" }
+    ];
 
-    // ========= Project expand/collapse =========
-    const bindProjectToggles = () => {
-      $$(".project").forEach(card => {
-        const details = $(".details", card);
-        const toggle = () => {
-          const isHidden = details.hasAttribute("hidden");
-          if (isHidden) details.removeAttribute("hidden");
-          else details.setAttribute("hidden", "");
-          toast(isHidden ? "Expanded project" : "Collapsed project");
-        };
-        card.addEventListener("click", (e) => {
-          // avoid toggling if user selects text
-          if (window.getSelection?.().toString()) return;
-          toggle();
-        });
-        card.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            toggle();
-          }
-        });
-      });
-    };
+    const WORK = [
+      {
+        title:"Supervisor — Best Menswear (Dublin)",
+        meta:"2024 → now",
+        chips:["Ops","Recons","KPIs"],
+        impact:"Owns daily ops + accuracy",
+        strength:"Accountability",
+        did:"Run day-to-day operations, resolve discrepancies, keep records clean.",
+        tools:"Excel • POS • reporting"
+      },
+      {
+        title:"Tax Analyst — EY (India)",
+        meta:"2023 → 2024",
+        chips:["Recons","Variance","Audit"],
+        impact:"Audit-ready workpapers",
+        strength:"Structured analysis",
+        did:"Reconciliations + variance checks. Clean schedules. Clear responses to audit queries.",
+        tools:"Excel • documentation"
+      },
+      {
+        title:"Trust & Safety (Team Lead) — Accenture (India)",
+        meta:"2022 → 2023",
+        chips:["Cases","SLA","Policy"],
+        impact:"Consistent decisions at scale",
+        strength:"Process discipline",
+        did:"High-volume case review, risk alerts, escalation logic, and clear rationale notes.",
+        tools:"Workflow tools • QA methods"
+      }
+    ];
 
-    // ========= Filter chips =========
-    let currentFilter = "all";
-    const setFilter = (f) => {
-      currentFilter = f;
-      $$(".chip").forEach(c => c.classList.toggle("active", c.dataset.filter === f));
-      $$(".project").forEach(p => {
-        const tags = (p.dataset.tags || "").split(",").map(x=>x.trim());
-        const show = (f === "all") || tags.includes(f);
-        p.style.display = show ? "" : "none";
-      });
-    };
+    const PROJECTS = [
+      {
+        title:"FinSec — Fraud Detection Prototype",
+        meta:"Python • risk scoring",
+        chips:["Data","Risk"],
+        impact:"Turns transactions into actionable alerts",
+        strength:"Signal design",
+        did:"Prototype that flags anomalies and outputs structured summaries.",
+        tools:"Python (basic) • data logic"
+      },
+      {
+        title:"BNPL Market Research — Ireland",
+        meta:"Regulatory • compliance lens",
+        chips:["Compliance","Research"],
+        impact:"Clear risk framing",
+        strength:"Writing",
+        did:"Summarized market + risk themes in BNPL models (consumer + compliance angles).",
+        tools:"Research • frameworks"
+      }
+    ];
 
-    // ========= Mini tilt effect =========
-    const bindTilt = () => {
-      const cards = $$("[data-tilt]");
-      cards.forEach(el => {
-        const onMove = (e) => {
-          const r = el.getBoundingClientRect();
-          const x = (e.clientX - r.left) / r.width - .5;
-          const y = (e.clientY - r.top) / r.height - .5;
-          el.style.transform = `translateY(-2px) rotateX(${(-y*6).toFixed(2)}deg) rotateY(${(x*8).toFixed(2)}deg)`;
-        };
-        const reset = () => { el.style.transform = ""; };
-        el.addEventListener("mousemove", onMove);
-        el.addEventListener("mouseleave", reset);
-      });
-    };
-
-    // ========= Tooltips =========
-    const bindTips = () => {
-      $$("[data-tip]").forEach(el => {
-        el.addEventListener("mouseenter", () => toast(el.dataset.tip));
-      });
-    };
-
-    // ========= Search overlay (press /) =========
-    const makeSearch = () => {
-      const overlay = document.createElement("div");
-      overlay.style.position="fixed";
-      overlay.style.inset="0";
-      overlay.style.background="rgba(0,0,0,.55)";
-      overlay.style.backdropFilter="blur(10px)";
-      overlay.style.display="none";
-      overlay.style.zIndex="999";
-      overlay.innerHTML = `
-        <div style="max-width:720px;margin:16vh auto 0;padding:0 14px;">
-          <div class="card pad" style="border-radius:28px;">
-            <div class="row">
-              <div>
-                <div class="title">Quick Search</div>
-                <div class="muted">Type to jump (experience, projects, skills, contact)</div>
-              </div>
-              <button class="pill ghost" id="closeSearch" type="button">Esc</button>
-            </div>
-            <div style="margin-top:12px;">
-              <input id="q" placeholder="Try: projects, skills, contact…" autocomplete="off"
-                style="width:100%;padding:14px 14px;border-radius:16px;border:1px solid var(--line);
-                       background:rgba(255,255,255,.03);color:var(--text);font:inherit;font-weight:750;" />
-              <div id="results" class="list" style="margin-top:12px;"></div>
-            </div>
-          </div>
+    // Render helpers
+    const makeRow = (obj, kind="item") => {
+      const el = document.createElement("div");
+      el.className = "row";
+      el.setAttribute("tabindex","0");
+      el.setAttribute("role","button");
+      el.innerHTML = `
+        <div class="leftCol">
+          <div class="title">${obj.title}</div>
+          <div class="meta">${obj.meta || ""}</div>
+        </div>
+        <div class="rightCol">
+          ${(obj.chips||[]).map(c=>`<span class="chip">${c}</span>`).join("")}
+          <span class="chip">Open</span>
         </div>
       `;
-      document.body.appendChild(overlay);
-
-      const show = () => { overlay.style.display="block"; $("#q", overlay).focus(); render(""); };
-      const hide = () => { overlay.style.display="none"; };
-
-      const targets = [
-        { key:"experience", label:"Experience", id:"work" },
-        { key:"projects", label:"Projects", id:"projects" },
-        { key:"skills", label:"Skills", id:"skills" },
-        { key:"education", label:"Education & Certifications", id:"education" },
-        { key:"contact", label:"Contact", id:"contact" },
-      ];
-
-      const render = (q) => {
-        const r = $("#results", overlay);
-        r.innerHTML = "";
-        const qn = q.trim().toLowerCase();
-        const filtered = targets.filter(t => !qn || t.key.includes(qn) || t.label.toLowerCase().includes(qn));
-        filtered.forEach(t => {
-          const btn = document.createElement("button");
-          btn.type="button";
-          btn.className="item";
-          btn.style.textAlign="left";
-          btn.style.cursor="pointer";
-          btn.innerHTML = `<div class="row"><div><div class="title">${t.label}</div><div class="meta">Jump to section</div></div><span class="tag">Enter</span></div>`;
-          btn.addEventListener("click", () => { hide(); smoothTo(t.id); toast(`Jumped to ${t.label}`); });
-          r.appendChild(btn);
-        });
-      };
-
-      $("#closeSearch", overlay).addEventListener("click", hide);
-      overlay.addEventListener("click", (e) => { if (e.target === overlay) hide(); });
-      $("#q", overlay).addEventListener("input", (e)=>render(e.target.value));
-
-      window.addEventListener("keydown", (e) => {
-        if (e.key === "/" && document.activeElement?.tagName !== "INPUT" && overlay.style.display !== "block") {
-          e.preventDefault(); show();
-        } else if (e.key === "Escape" && overlay.style.display === "block") {
-          e.preventDefault(); hide();
-        } else if ((e.key === "Enter") && overlay.style.display === "block") {
-          // activate first result
-          const first = $("#results .item", overlay);
-          if (first) first.click();
-        }
+      el.addEventListener("click", ()=>openModal(obj));
+      el.addEventListener("keydown",(e)=>{
+        if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openModal(obj); }
       });
-
-      return { show, hide };
+      return el;
     };
 
-    // ========= Theme toggle =========
+    // Modal
+    const openModal = (obj) => {
+      $("#mTitle").textContent = obj.title || "Details";
+      $("#mMeta").textContent = obj.meta || "";
+      $("#mImpact").textContent = obj.impact || "—";
+      $("#mStrength").textContent = obj.strength || "—";
+      $("#mDid").textContent = obj.did || "—";
+      $("#mTools").textContent = obj.tools || "—";
+      $("#modalBg").style.display = "block";
+      toast("Opened");
+    };
+    const closeModal = () => { $("#modalBg").style.display = "none"; };
+
+    // Theme
     const setTheme = (t) => {
       document.body.setAttribute("data-theme", t);
       localStorage.setItem("theme", t);
-      toast(t === "light" ? "Light mode" : "Dark mode");
+      toast(t==="light" ? "Light" : "Dark");
     };
 
-    // ========= Copy contact =========
+    // Copy contact
     const copyContact = async () => {
       const email = $("#emailText").textContent.trim();
-      const payload = `Asfiya Firdose\nEmail: ${email}\nLinkedIn: https://linkedin.com/in/asfiya-firdose\nLocation: Dublin, Ireland`;
+      const text = `Asfiya Firdose\nEmail: ${email}\nLinkedIn: https://linkedin.com/in/asfiya-firdose\nLocation: Dublin`;
       try{
-        await navigator.clipboard.writeText(payload);
-        toast("Copied contact details");
+        await navigator.clipboard.writeText(text);
+        toast("Copied");
       }catch{
-        toast("Copy failed — your browser blocked clipboard");
+        toast("Copy blocked");
       }
     };
 
-    // ========= Print/Download CV =========
-    const printPage = () => {
-      toast("Preparing print view…");
-      window.print();
-    };
+    // Command palette
+    const COMMANDS = [
+      { key:"work", label:"Work", id:"work" },
+      { key:"projects", label:"Projects", id:"projects" },
+      { key:"about", label:"About", id:"about" },
+      { key:"contact", label:"Contact", id:"contact" },
+      { key:"theme", label:"Toggle Theme", fn:()=>$("#themeBtn").click() }
+    ];
 
-    // ========= Keyboard shortcuts =========
-    const bindHotkeys = () => {
-      window.addEventListener("keydown", (e) => {
-        if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
-        if (e.key.toLowerCase() === "g") smoothTo("projects");
-        if (e.key.toLowerCase() === "t") $("#themeBtn").click();
-      });
+    const openCmd = () => {
+      $("#cmdBg").style.display = "block";
+      $("#cmdInput").value = "";
+      renderCmd("");
+      $("#cmdInput").focus();
     };
+    const closeCmd = () => { $("#cmdBg").style.display = "none"; };
 
-    // ========= Filter chip binding =========
-    const bindFilters = () => {
-      $$(".chip").forEach(btn => {
-        btn.addEventListener("click", () => {
-          setFilter(btn.dataset.filter);
-          toast(`Filtered: ${btn.dataset.filter}`);
+    const renderCmd = (q) => {
+      const list = $("#cmdList");
+      list.innerHTML = "";
+      const s = q.trim().toLowerCase();
+      const items = COMMANDS.filter(c => !s || c.key.includes(s) || c.label.toLowerCase().includes(s));
+      items.forEach(c=>{
+        const el = document.createElement("div");
+        el.className = "row";
+        el.style.cursor = "pointer";
+        el.innerHTML = `
+          <div class="leftCol">
+            <div class="title">${c.label}</div>
+            <div class="meta">${c.id ? "Jump" : "Action"}</div>
+          </div>
+          <div class="rightCol"><span class="chip">Enter</span></div>
+        `;
+        el.addEventListener("click", ()=>{
+          closeCmd();
+          if (c.fn) c.fn();
+          if (c.id) smoothTo(c.id);
+          toast("Done");
         });
+        list.appendChild(el);
       });
     };
 
-    // ========= Init =========
+    // Init
     const init = () => {
-      // theme
+      // Theme from storage
       const saved = localStorage.getItem("theme");
       if (saved === "light" || saved === "dark") setTheme(saved);
 
-      // render + bind
-      renderSignals();
-      bindProjectToggles();
-      bindFilters();
-      bindTilt();
-      bindTips();
-      makeSearch();
-      bindHotkeys();
+      // Render "Now"
+      const nl = $("#nowList");
+      NOW.forEach(n=>{
+        const r = makeRow({ ...n, chips:["Now"] });
+        nl.appendChild(r);
+      });
 
-      // nav smooth scrolling
+      // Render work
+      const wl = $("#workList");
+      WORK.forEach(w=>{
+        const r = makeRow(w);
+        wl.appendChild(r);
+      });
+
+      // Render projects
+      const pl = $("#projectList");
+      PROJECTS.forEach(p=>{
+        const r = makeRow(p);
+        pl.appendChild(r);
+      });
+
+      // Smooth nav
       $$('a[href^="#"]').forEach(a=>{
         a.addEventListener("click",(e)=>{
           const id = a.getAttribute("href").slice(1);
@@ -942,21 +680,50 @@
         });
       });
 
-      $("#themeBtn").addEventListener("click", () => {
+      // Buttons
+      $("#themeBtn").addEventListener("click", ()=>{
         const cur = document.body.getAttribute("data-theme") || "dark";
-        setTheme(cur === "dark" ? "light" : "dark");
+        setTheme(cur==="dark" ? "light" : "dark");
       });
       $("#copyBtn").addEventListener("click", copyContact);
-      $("#downloadBtn").addEventListener("click", printPage);
+      $("#printBtn").addEventListener("click", ()=>window.print());
 
-      // Default filter
-      setFilter("all");
+      // Modal close
+      $("#closeModal").addEventListener("click", closeModal);
+      $("#modalBg").addEventListener("click", (e)=>{ if(e.target === $("#modalBg")) closeModal(); });
+
+      // Command
+      $("#openCmd").addEventListener("click", openCmd);
+      $("#closeCmd").addEventListener("click", closeCmd);
+      $("#cmdInput").addEventListener("input", (e)=>renderCmd(e.target.value));
+
+      // Keyboard
+      window.addEventListener("keydown",(e)=>{
+        const isTyping = ["INPUT","TEXTAREA"].includes(document.activeElement?.tagName);
+        if(!isTyping && e.key === "/"){ e.preventDefault(); openCmd(); }
+        if(e.key === "Escape"){ closeModal(); closeCmd(); }
+        if(!isTyping && e.key.toLowerCase() === "t"){ $("#themeBtn").click(); }
+        if($("#cmdBg").style.display === "block" && e.key === "Enter"){
+          const first = $("#cmdList .row");
+          if(first) first.click();
+        }
+      });
+
+      // Scroll progress
+      const prog = $("#progress");
+      window.addEventListener("scroll", ()=>{
+        const h = document.documentElement;
+        const max = h.scrollHeight - h.clientHeight;
+        const p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+        prog.style.width = p.toFixed(2) + "%";
+      });
+
+      toast("Live");
     };
 
     init();
   </script>
 
-  <!-- JSON-LD (helps recruiters/Google understand your page) -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -965,8 +732,7 @@
     "address":{"@type":"PostalAddress","addressLocality":"Dublin","addressCountry":"IE"},
     "url":"https://linkedin.com/in/asfiya-firdose",
     "sameAs":["https://linkedin.com/in/asfiya-firdose"],
-    "jobTitle":"FinTech / Compliance / Analytics",
-    "knowsAbout":["AML","Financial Crime","Compliance","Risk","Data Analysis","Excel","Python","Power BI"]
+    "jobTitle":"FinTech • Compliance • Analytics"
   }
   </script>
 </body>
